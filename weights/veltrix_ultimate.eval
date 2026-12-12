@@ -1,0 +1,18 @@
+# Veltrix-Ultimate 2.0 evaluation weights
+# trained on 2236 positions labelled by Stockfish (teacher search)
+# sigmoid loss (K=400): 0.016861
+# format: <Knob>=<value>, 100 = neutral scale; see docs/TRAINING.md
+ScalePST=100
+ScaleMobility=70
+ScaleKingSafety=115
+ScaleShelter=85
+ScalePawnStruct=85
+ScalePassed=70
+ScaleBishopPair=70
+ScaleOutpost=130
+ScaleRookFile=130
+ScaleRook7th=130
+ScaleRookPasser=50
+ScaleKingPasser=50
+ScaleMopUp=100
+TempoCp=30
